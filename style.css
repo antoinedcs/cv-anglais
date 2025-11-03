@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    padding: 0;
+
+}
+
+h1 {
+    margin: 0;
+    padding: 0;
+
+}
+
+div#middle {
+
+    height: 1000px;
+    width: 100%;
+    background-color: rgb(255, 238, 183);
+
+
+}
+
+div#menu {
+
+    float: left;
+    height: 1000px;
+    width: 400px;
+    text-align: center;
+
+
+
+}
+
+div#menuA {
+    height: 1000px;
+    width: 400px;
+    background-color: rgb(184, 136, 104);
+
+}
+
+div#menuC {
+
+
+    float: right;
+    height: 200px;
+    width: 200px;
+    background-image: url("img/profile.png");
+    background-position: center;
+
+
+
+}
+
+div#info1 {
+
+    height: 200px;
+
+}
+
+div#info2 {
+
+    height: 200px;
+
+}
+
+div#info3 {
+
+    height: 200px;
+
+}
+
+div#info4 {
+
+    height: 200px;
+
+}
+
+div#info5 {
+
+    height: 200px;
+
+}
